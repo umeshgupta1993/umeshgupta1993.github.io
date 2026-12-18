@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Umesh Gupta – Journey Map</title>
+<meta name="claude:search" content="A one-page personal introduction for Umesh Gupta, a bank manager at Canara Bank and mechanical engineering graduate of IIT (ISM) Dhanbad. A vertical journey map shows his path from engineering student to banker across several Indian states, with family and a love of science. Also called a personal profile or career timeline.">
+<style>
+:root{
+  --bg:#f6f3ec; --surface:#fffdf8; --ink:#1d2a33; --muted:#5d6b73;
+  --line:#c9c2b2; --blue:#1f5f8b; --gold:#c8962e; --teal:#2f7f73;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14191d; --surface:#1c2328; --ink:#eae6dc; --muted:#a2adb3;
+    --line:#3a464e; --blue:#6fb0dc; --gold:#e0b04e; --teal:#5fbfae;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14191d; --surface:#1c2328; --ink:#eae6dc; --muted:#a2adb3;
+  --line:#3a464e; --blue:#6fb0dc; --gold:#e0b04e; --teal:#5fbfae;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:40px 22px 56px}
+header{margin-bottom:40px}
+h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
+.role{font-size:1.15rem;color:var(--blue);margin:0 0 14px}
+.intro{color:var(--muted);max-width:56ch;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none;
+  font-family:system-ui,sans-serif;font-size:.85rem}
+.tags li{border:1px solid var(--line);background:var(--surface);padding:4px 12px;border-radius:999px}
+h2{font-size:1.3rem;margin:0 0 22px}
+.map{position:relative;margin:0;padding:0 0 0 34px;list-style:none}
+.map::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;
+  background:repeating-linear-gradient(var(--line) 0 6px,transparent 6px 11px)}
+.stop{position:relative;margin-bottom:22px}
+.stop::before{content:"";position:absolute;left:-34px;top:6px;width:20px;height:20px;border-radius:50%;
+  background:var(--bg);border:4px solid var(--blue)}
+.stop.now::before{border-color:var(--gold);background:var(--gold)}
+.stop.home::before{border-color:var(--teal)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.card h3{margin:0 0 4px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.when{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--muted);margin:0 0 4px}
+.states{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.states span{width:30px;height:8px;border-radius:4px;background:var(--blue);opacity:.75}
+.states span:nth-child(2){opacity:.6}.states span:nth-child(3){opacity:.5}
+.states span:nth-child(4){opacity:.4}.states span:nth-child(5){opacity:.3;background:none;border:1px dashed var(--blue)}
+footer{margin-top:36px;font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Umesh Gupta</h1>
+    <p class="role">Bank Manager, Canara Bank</p>
+    <p class="intro">An engineer who became a banker, and still looks at the world with a scientist’s curiosity.</p>
+    <ul class="tags">
+      <li>Mechanical engineer</li>
+      <li>IIT (ISM) Dhanbad</li>
+      <li>Loves science</li>
+      <li>Husband and father of two</li>
+    </ul>
+  </header>
+
+  <h2>My journey so far</h2>
+  <ol class="map">
+    <li class="stop">
+      <div class="card">
+        <h3>IIT Dhanbad</h3>
+        <p>Bachelor’s degree in Mechanical Engineering. This is where I learned to break big problems into small, solvable parts.</p>
+      </div>
+    </li>
+    <li class="stop">
+      <div class="card">
+        <h3>Joined Canara Bank</h3>
+        <p>Moved from machines to money, bringing an engineer’s way of thinking to banking.</p>
+      </div>
+    </li>
+    <li class="stop">
+      <div class="card">
+        <h3>Postings across 4–5 states</h3>
+        <p>New cities, new languages, new communities. Each posting taught me how differently people live and bank.</p>
+        <div class="states" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+    </li>
+    <li class="stop home">
+      <div class="card">
+        <h3>A family of four</h3>
+        <p>Married, with a son and a daughter who travelled with me through every move.</p>
+      </div>
+    </li>
+    <li class="stop now">
+      <div class="card">
+        <h3>Today: Bank Manager</h3>
+        <p>Leading a branch at Canara Bank, and still curious about how things work.</p>
+      </div>
+    </li>
+  </ol>
+
+  <footer>Science, family and service: the three things that keep me moving.</footer>
+</main>
+</body>
+</html>
